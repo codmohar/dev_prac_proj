@@ -1,0 +1,24 @@
+We use pern stack to build this project.
+
+Pern :- it for staoragew purpose
+
+Express :- its a framework is a ready to toolbox for building web apps faster and more easily
+Node server :- js runs the server side
+
+ in backend 
+we use typescript in nodejs
+npm install -D typescript ts-node nodemon drizzle-kit @types/express @types/cors @types/pg
+
+
+
+
+in frontend 
+we use normal javascript 
+
+structured database :- posgres , sql
+unstructudatabase :- mongodbred ,cassandra
+
+
+for production purpose :
+we need to write the ,build : "tsc" in the package .json next to dev
+run the build , by npm run build 
